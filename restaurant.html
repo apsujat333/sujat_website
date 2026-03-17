@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Amirtham Iconic</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:verdana;
+}
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:black;
+color: white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:0.3s;
+}
+nav a:hover{
+color:orange;
+}
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+.hero-content h1{
+font-size:50px;
+margin-bottom:15px;
+}
+.hero-content p{
+font-size:18px;
+margin-bottom:20px;
+}
+.btn{
+padding:10px 25px;
+background:orange;
+border:none;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+.btn:hover{
+background:darkorange;
+transform:scale(1.05);
+}
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+padding:60px;
+}
+.about img{
+width:100%;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+.about-text h2{
+margin-bottom:15px;
+}
+.menu{
+padding:60px;
+}
+.menu h2{
+margin-bottom:20px;
+}
+.menu h3{
+margin:20px 0 10px;
+}
+table{
+width:100%;
+border-collapse:collapse;
+margin-bottom:20px;
+}
+th, td{
+border:1px solid #ddd;
+padding:10px;
+text-align:left;
+}
+th{
+background:#f4f4f4;
+}
+.section-gray{
+background:#f8f8f8;
+padding:60px;
+}
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:20px;
+}
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-5px);
+}
+.card img{
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+}
+.contact{
+padding:60px;
+}
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+margin-top:20px;
+}
+form input, form textarea{
+width:100%;
+padding:10px;
+margin-bottom:15px;
+border:1px solid #ccc;
+}
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+footer a{
+color:orange;
+margin:0 10px;
+text-decoration:none;
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">🍽 Amirtham Iconic</div>
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<section class="hero">
+<div class="hero-content">
+<h1>Authentic South Indian Dishes</h1>
+<p>Experience the taste of tradition with every bite</p>
+<button class="btn">View Menu</button>
+</div>
+</section>
+<section id="about" class="about">
+<div>
+<img src="restaurant_img.avif" alt="Restaurant">
+</div>
+<div class="about-text">
+<h2>About Us</h2>
+<p>
+Amirtham Iconic delivers authentic South Indian cuisine crafted from
+traditional recipes and premium ingredients. We combine culture,
+comfort, and flavor in every dish served.
+</p><br><br>
+<p>Amirtham Iconic is a modern dining restaurant known for serving authentic South Indian cuisine with traditional flavors and high-quality ingredients. The restaurant focuses on delivering a hygienic, comfortable, and family-friendly atmosphere while maintaining the richness of classic recipes. With carefully crafted dishes, warm hospitality, and consistent taste, Amirtham Iconic aims to provide a memorable and satisfying dining experience for every customer.</p>
+</div>
+</section>
+<section id="menu" class="menu">
+<h2>Our Menu</h2>
+<h3>Pizza</h3>
+<table>
+<tr><th>Name</th><th>Description</th><th>Price</th></tr>
+<tr><td>Margherita</td><td>Classic cheese delight</td><td>₹199</td></tr>
+</table>
+<h3>Pasta</h3>
+<table>
+<tr><th>Name</th><th>Description</th><th>Price</th></tr>
+<tr><td>White Sauce</td><td>Creamy and smooth</td><td>₹179</td></tr>
+</table>
+<h3>Desserts</h3>
+<table>
+<tr><th>Name</th><th>Description</th><th>Price</th></tr>
+<tr><td>Gulab Jamun</td><td>Sweet Indian classic</td><td>₹99</td></tr>
+</table>
+</section>
+<section class="section-gray">
+<h2>Special Offers</h2>
+<div class="card-container">
+<div class="card">
+<img src="food_img.avif">
+<h3>Weekend Combo</h3>
+<p>Flat 20% off on family meals.</p>
+<button class="btn">Grab Now</button>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65">
+<h3>Student Offer</h3>
+<p>Show ID & get 15% discount.</p>
+<button class="btn">Avail Offer</button>
+</div>
+</div>
+</section>
+<section class="section-gray">
+<h2>Testimonials</h2>
+<div class="card-container">
+<div class="card">
+<h4>Rahul</h4>
+<p>Best South Indian experience!</p>
+<p>★★★★★</p>
+</div>
+<div class="card">
+<h4>Priya</h4>
+<p>Great ambiance and taste.</p>
+<p>★★★★☆</p>
+</div>
+</div>
+</section>
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+<div class="contact-grid">
+<form>
+<input type="text" placeholder="Name" required>
+<input type="email" placeholder="Email" required>
+<textarea rows="4" placeholder="Message"></textarea>
+<button class="btn">Submit</button>
+</form>
+<div>
+<p><strong>Address:</strong> Chennai, Tamil Nadu</p>
+<p><strong>Phone:</strong> +91 9787731041</p>
+</div>
+</div>
+</section>
+<footer>
+<p>© 2026 Amirtham Iconic | All Rights Reserved</p>
+<div>
+<a href="#">Facebook</a>
+<a href="#">Instagram</a>
+</div>
+</footer>
+</body>
+</html>
